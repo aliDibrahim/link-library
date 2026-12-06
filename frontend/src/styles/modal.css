@@ -1,0 +1,184 @@
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: grid;
+  place-items: center;
+  z-index: 500;
+}
+
+.modal {
+  background: var(--card-bg);
+  padding: 1.5rem;
+  border-radius: 4px;
+  width: 90%;
+  max-width: 420px;
+  border: 1px solid var(--border);
+}
+
+.modal h2 {
+  margin-bottom: 1rem;
+}
+
+.modal input,
+.modal select {
+  width: 100%;
+  padding: 0.6rem;
+  margin-bottom: 0.8rem;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text);
+}
+
+.modal input::placeholder {
+  transition-duration: 0.3s;
+}
+
+.modal input:focus,
+.modal select:focus {
+  outline: none;
+
+}
+
+.modal input:focus::placeholder {
+  opacity: 0;
+}
+
+.modal select  {
+  background-color: var(--card-bg);
+}
+.modal select option {
+  color: var(--text);
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-top: 12px;
+}
+
+
+.modal-actions button {
+  background: var(--primary);
+  border: 1px solid #6b7280;
+  color: white;
+  padding: 0.4rem 1rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition-duration: 0.3s;
+}
+
+.modal-actions button:hover {
+  background: #f3f4f6;
+  color: #374151;
+  border-color: #374151;
+}
+
+.modal-actions button.delete:hover {
+  background: #ff9898;
+  color: #b91c1c;
+  border-color: #b91c1c;
+}
+/* File Upload Styles */
+.file-upload {
+  position: relative;
+  margin-bottom: 0.8rem;
+  border: 2px dashed var(--border);
+  border-radius: 8px;
+  padding: 2rem 1rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: rgba(139, 92, 246, 0.03);
+}
+
+.file-upload:hover {
+  border-color: var(--primary);
+  background: rgba(139, 92, 246, 0.08);
+}
+
+.file-upload.drag-active {
+  border-color: var(--primary);
+  background: rgba(139, 92, 246, 0.15);
+  transform: scale(1.02);
+}
+
+.file-input-hidden {
+  display: none;
+}
+
+.file-upload-label {
+  cursor: pointer;
+  display: block;
+}
+
+.upload-icon {
+  font-size: 2.5rem;
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.upload-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.upload-text .main-text {
+  color: var(--text);
+  font-weight: 500;
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.upload-text .sub-text {
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+.upload-text .check-icon {
+  font-size: 1.8rem;
+  color: #10b981;
+  animation: checkPop 0.6s ease-out;
+}
+
+@keyframes checkPop {
+  0% {
+    transform: scale(0);
+  }
+
+  50% {
+    transform: scale(1.2);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+.upload-text .file-name {
+  color: var(--text);
+  font-weight: 500;
+  margin: 0;
+  word-break: break-word;
+  font-size: 0.9rem;
+}
