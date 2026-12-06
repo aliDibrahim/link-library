@@ -46,7 +46,7 @@ export default function LinkCard({ link }) {
     <>
       <div className="link-card">
         <img
-          src={`http://localhost:5000/uploads/${link.image}`}
+          src={`http://localhost:5250/uploads/${link.image}`}
           alt={link.title}
           className="link-image"
         />
